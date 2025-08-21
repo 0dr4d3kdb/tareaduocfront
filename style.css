@@ -65,8 +65,8 @@ a:hover{
 }
 
 .titulo1{
-    font-size: 2rem;
-    font-weight: 600;
+    font-size: 2.2rem;
+    font-weight: 800;
     padding-bottom: 1rem;
 }
 
@@ -83,7 +83,7 @@ a:hover{
     padding-top: 2rem;
 }
 
-#img{
+#img1{
 
     display: flex;
     justify-content: flex-end;
@@ -91,17 +91,14 @@ a:hover{
     width: 50vw;
 }
 
-#imgperro{
-    max-width: 340px;
-    max-height: 340px;
-    height: 48vh;
+.imgperro{
     width: 22vw;
     border-radius: 50%;
     aspect-ratio: 1 / 1;
     object-fit: cover;
 }
 
-#texto{
+#texto1{
     display: flex;
     align-items: flex-start;
     justify-content: center;
@@ -110,7 +107,7 @@ a:hover{
     row-gap: 1rem;
 }
 
-#texto>p{
+#texto1>p{
     width: 60%;
     font-size: .85rem;
 }
@@ -118,3 +115,206 @@ a:hover{
 #linda{
     font-size: 3rem;
 }
+
+#clientes{
+    background-color: #ffffff;
+    width: 100vw;
+    height: 60vh;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+#happyclientes{
+    font-size: 2.2rem;
+    font-weight: 800;
+    padding: 1rem 0 1rem 0;
+}
+
+.perrinho{
+    width: 18vw;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    padding: .1rem;
+}
+
+#main2{
+    display: flex;
+    height: 52vh;
+    width: 100vw;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 3rem;
+    flex-direction: row-reverse;
+}
+
+#img2{
+    display: flex;
+    justify-content: flex-start;
+    width: 50vw;
+    padding-bottom: 2rem;
+}
+
+#texto2{
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    flex-direction: column;
+    width: 50vw;
+    row-gap: 1rem;
+    padding-left: 2rem;
+}
+
+#texto2>p{
+    width: 60%;
+    font-size: .85rem;
+}
+
+#seccion1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: #FFF9EB;
+    width: 100vw;
+    height: 40vh;
+}
+
+#petowners{
+    font-size: 2.2rem;
+    font-weight: 800;
+    padding: 1rem 0 2rem 0;
+}
+
+#publi{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100vw;
+}
+
+.publicidad{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 5rem 0 5rem;
+}
+
+#seccion2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100vw;
+    height: 50vh;
+    padding-bottom: 2rem;
+}
+
+#fotos2{
+    display: flex;
+    width: 100vw;
+    height: 55%;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    row-gap: 1rem;
+}
+
+#follow{
+    font-size: 2.2rem;
+    font-weight: 800;
+    padding: 5rem 0 0 0;
+}
+
+#imgfinals{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+}
+
+.mascotas{
+    width: 12vw;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    padding: .15rem;
+    padding-bottom: .5rem;
+}
+
+#bottom{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
+    height: 60vh;
+}
+
+#morao{
+    background-color: #963BEC;
+    height: 70%;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#suscribe{
+    display: flex;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 2.2rem;
+    font-weight: 800;
+    padding: 1.5rem 0 1rem 0;
+}
+
+#inputs{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#inputs p{
+    color: #ffffff;
+}
+
+#inputs input{
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #ffffff;
+    padding: 5px;
+    color: #ffffff;
+}
+
+#inputs .input{
+    padding: .8rem;
+}
+
+#boton{
+    display: flex;
+    justify-content: center;
+}
+
+button{
+    background-color: #FFC526;
+    border: none;
+    padding: 10px 15px;
+}
+
+#gris{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: column;
+    background-color: #303030;
+}
+
+#gris p{
+    color: #ffffff;
+    padding: 2rem;
+    font-size: .6rem;
+}
+
