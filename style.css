@@ -1,0 +1,201 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+#first {
+    display: flex;
+
+}
+
+#first>p,
+#first>nav {
+    display: flex;
+    width: 50vw;
+    justify-content: center;
+    align-items: center;
+    height: 7vh;
+    column-gap: 2rem;
+    animation: aparece 1s;
+}
+
+a {
+    color: #000000;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #c612e2;
+}
+
+#second {
+    display: flex;
+    flex-direction: column;
+    row-gap: .5rem;
+    background-color: #F9CC3B;
+    height: 40vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#second>p,
+#second>h1 {
+    animation: derecha 1s;
+}
+
+@keyframes derecha {
+    from {
+        opacity: 0;
+        margin-left: -600px;
+    }
+
+    to {
+        opacity: 1;
+        margin-left: 0px;
+    }
+}
+
+@keyframes aparece {
+    from {
+        opacity: 0;
+        transform: scale(0);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+#second>p {
+    width: 40vw;
+}
+
+
+
+#third,
+#fifth {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 2rem;
+    height: 36vw;
+}
+
+.image {
+    height: 28vw;
+    width: 28vw;
+    border-radius: 50%;
+    background-image: url(images/gato1.png);
+    background-color: #DFDED9;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    animation: aparece 1s;
+}
+
+.textos {
+    width: 28vw;
+    display: flex;
+    flex-direction: column;
+    row-gap: .6rem;
+}
+
+.textos>p:nth-child(2) {
+    font-weight: 600;
+}
+
+.textos>p:nth-child(3) {
+    font-weight: 300;
+    font-size: 1.7rem;
+}
+
+.textos>p:nth-child(4)>span {
+    color: #c612e2;
+}
+
+#fourth {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: .7rem;
+}
+
+#clients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    width: 799px;
+    justify-content: center;
+
+}
+
+@keyframes skew {
+    from {
+        transform: rotate(-50deg) scale(.5);
+        opacity: 0;
+    }
+
+    to {
+        transform: rotate(0deg) scale(1);
+        opacity: 1;
+    }
+}
+
+.client {
+    background-image: url(images/gato2.png);
+    width: 200px;
+    height: 200px;
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #DFDED9;
+    animation: skew 1s;
+}
+
+@media(max-width:850px) {
+    #second>p {
+        width: 90vw;
+    }
+
+    #third,#fifth {
+        height: fit-content;
+        padding: 5vh 0px;
+    }
+}
+
+@media(max-width:600px) {
+    #clients{
+        width: fit-content;
+    }
+
+    #third, #fifth{
+        flex-direction: column;
+    }
+    .textos{
+        width: 90vw;
+        padding: 0px 5vw;
+        row-gap: 2rem;
+    }
+    .image{
+        width: 50vw;
+        height: 50vw;
+    }
+}
+
+@media(max-width:480px) {
+    #first{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #second{
+        height: 60vh;
+    }
+
+}
